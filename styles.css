@@ -1,11 +1,22 @@
+:root {
+    --engDeptGreen: #505A2F;
+}
 body {
     background-color: #292827;
     font-family: Arial, Helvetica, sans-serif;
 
     div.container { /* Container div */
-        width: 780px;
+        min-width: 290px;
+        max-width: 780px;
         margin: 0 auto;
         background-color: #fff;
+
+        header {
+            img {
+                display: block;
+                width: 100%;
+            }
+        }
 
         section.middle {
             padding: 10px;
@@ -39,6 +50,15 @@ body {
                     }
                 }
 
+                &.drop-down-menu {
+                    border: 1px solid black;
+                    margin-top: 10px;
+
+                    select {
+                        width: 100%;
+                    }
+                }
+
                 &.bottom {
                     text-transform: lowercase;
                 }
@@ -48,9 +68,18 @@ body {
         div.brown-box {
             min-height: 400px;
             background-color: #C8CAAF;
-            padding: 20px 30px;
+            padding: 10px;
             margin: 10px 0 100px 0;
             border-radius: 10px;
+
+            main {
+                background-color: white;
+                padding: 10px;
+
+                img {
+                    width: 100%;
+                }
+            }
 
             aside {
 
@@ -70,13 +99,13 @@ body {
                             color: black;
                             padding: 10px 0 10px 15px;
                             text-transform: uppercase;
-                            border-bottom: 2px solid #505A2F;
+                            border-bottom: 2px solid var(--engDeptGreen);
                             text-decoration: none;
                             font-size: 10px;
 
                             &:hover {
                                 color: white;
-                                background-color: #505A2F;
+                                background-color: var(--engDeptGreen);
                             }
                         }
                     }
@@ -100,7 +129,7 @@ body {
                     }
 
                     h1 {
-                        color: #505A2F;
+                        color: var(--engDeptGreen);
                         border-bottom: 2px dashed #A13D37;
                         font-size: 16px;
                         text-transform: uppercase;
@@ -128,6 +157,56 @@ body {
             color: white;
             font-size: 10px;
             padding: 10px;
+        }
+
+        @media screen and (width >= 800px) {
+            /* A breakpoint */
+            border: 10px solid yellow;
+
+            section.middle {
+                > nav {
+                    text-align: right;
+
+                    &.drop-down-menu {
+                        display: none;
+                    }
+                }
+
+                div.brown-box {
+                    padding: 20px 30px;
+
+                    aside {
+                        &.left-side {
+                            display: block;
+                            float: left;
+                            width: 30%;
+
+                            nav {
+                                a {
+                                    display: block;
+                                    text-transform: uppercase;
+                                    font-size: 11px;
+                                    color: black;
+                                    padding: 10px 0 10px 15px;
+                                    border-bottom: 2px solid var(--engDeptGreen);
+                                    text-decoration: none;
+
+                                    &.hover {
+                                        background-color: var(--engDeptGreen);
+                                        color: white;
+                                    }
+                                }
+                            }
+                        }
+                    }
+
+                    main {
+                        float: right;
+                        width: 60%;
+                    }
+                }
+            }
+
         }
     }
 }
