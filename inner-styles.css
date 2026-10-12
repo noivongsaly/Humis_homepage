@@ -1,65 +1,134 @@
+:root {
+    --engDeptGreen: #505A2F;
+    --black: #000000;
+    --green-light: #BAB697;
+    --grey-light: #F2F1F0;
+}
+/* I'm doing mobile styling FIRST!! */
 body {
     background-color: #282726;
     display: flex;
 
-   section.container {
-       background-color: #FFFFFF;
-       display: flex;
-       flex-direction: column;
-       min-height: 70vh;
-       justify-content: space-between;
-       max-width: 780px;
+    section.container {
+        background-color: #FFFFFF;
+        display: flex;
+        flex-direction: column;
+        min-height: 70vh;
+        justify-content: space-between;
+        max-width: 780px;
 
-       header {
-           img {
-               width: 100%;
-           }
+        header {
+            img {
+                width: 100%;
+            }
 
-       }
+        }
 
-       section.middle {
-           display: flex;
-           flex-direction: column;
-           height: 100%;
-           justify-content: space-between;
+        section.middle {
+            height: 100%;
 
-           nav.drop-down-menu {
+            div.left-side {
+                display: none;
+            }
+        }
 
-           }
+        section.inner {
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+            justify-content: space-between;
 
-           nav.minor {
-                   a {
-                       color: #000;
-                       border-right: black 1px solid;
-                       padding-right: 5px;
-                       margin-right: 5px;
-                       text-decoration: none;
+            nav.drop-down-menu {
 
-                       &:hover {
-                           text-decoration: underline;
-                       }
+            }
 
-                       img {
-                           vertical-align: middle;
-                       }
+            nav.minor {
+                display: flex;
+                justify-content: center;
+                font-size: 10px;
 
-                       &:last-of-type {
-                           border-right: none;
-                       }
-                   }
+                a {
+                    color: #000;
+                    border-right: black 1px solid;
+                    padding-right: 5px;
+                    margin-right: 5px;
+                    text-decoration: none;
 
-               }
-       }
+                    &:hover {
+                        text-decoration: underline;
+                    }
 
-       @media screen and (width >= 600px) {
-           section.middle {
-               > nav.drop-down-menu {
-                   display: none;
-               }
-           }
-       }
+                    img {
+                        vertical-align: middle;
+                    }
+
+                    &:last-of-type {
+                        border-right: none;
+                    }
+                }
+                main {
+                    padding: 30px;
+                }
+
+            }
+        }
+
+        footer {
+            color: white;
+            background-color: #282726;
+            text-align: center;
+            padding: 10px;
+            font-size: 10px;
+        }
+
+        @media screen and (width >= 600px) {
+            section.middle {
+                flex-direction: row;
+
+                > div.left-side {
+                    display: flex;
+                    flex-direction: column;
+                    justify-content: space-between;
+                    width: 30%;
+                    background-color: var(--grey-light);
+                    border-right: 2px solid var(--green-light);
+                }
+
+                nav.left-nav {
+                    margin: 20px 10px 10px 0;
+                    border: 10px solid blue;
+
+                    a {
+                        display: block;
+                        text-transform: uppercase;
+                        font-size: 11px;
+                        color: black;
+                        padding: 10px 0 10px 15px;
+                        border-bottom: 2px solid var(--engDeptGreen);
+                        text-decoration: none;
+
+                        &.hover {
+                            background-color: var(--engDeptGreen);
+                            color: white;
+                        }
+                    }
+                }
+            }
+
+                section.inner {
+                    width: 70%;
+
+                    nav.drop-down-menu {
+                        display: none;
+                    }
+
+                    nav.minor {
+                        justify-content: flex-end;
+                    }
+                }
+            }
+        }
 
 
-       }
+    }
 
-       }
