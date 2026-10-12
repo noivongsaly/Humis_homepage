@@ -6,8 +6,9 @@ body {
        background-color: #FFFFFF;
        display: flex;
        flex-direction: column;
-       min-height: 100vh;
+       min-height: 70vh;
        justify-content: space-between;
+       max-width: 780px;
 
        header {
            img {
@@ -19,16 +20,41 @@ body {
        section.middle {
            display: flex;
            flex-direction: column;
+           height: 100%;
+           justify-content: space-between;
 
            nav.drop-down-menu {
-               display: none;
+
            }
+
+           nav.minor {
+                   a {
+                       color: #000;
+                       border-right: black 1px solid;
+                       padding-right: 5px;
+                       margin-right: 5px;
+                       text-decoration: none;
+
+                       &:hover {
+                           text-decoration: underline;
+                       }
+
+                       img {
+                           vertical-align: middle;
+                       }
+
+                       &:last-of-type {
+                           border-right: none;
+                       }
+                   }
+
+               }
        }
 
        @media screen and (width >= 600px) {
            section.middle {
                > nav.drop-down-menu {
-                   display: flex;
+                   display: none;
                }
            }
        }
