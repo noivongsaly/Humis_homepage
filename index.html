@@ -2,8 +2,11 @@
 <html lang="en" xmlns="http://www.w3.org/1999/html">
 <head>
     <meta charset="UTF-8">
-    <title>Humis Homepage in GitHub</title>
-    <link rel="stylesheet" href="styles.css">
+    <title>Humis Homepage</title>
+    <link rel="stylesheet" href="homepage-styles.css">
+    <link rel="stylesheet" href="typography.css">
+    <link rel="stylesheet" href="images.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0z">
 </head>
 
 <body>
@@ -22,63 +25,58 @@
         <nav>
             <a href="#">Campus directory</a>
             <a href="#">Department calendar</a>
-            <a href="#">Contact us</a>
+            <a href="contact-us.html">Contact us</a>
             <a href="#">
                 <img src="files/u_small.gif" alt="U of U logo"/>
             </a>
         </nav>
 
+        <nav class="drop-down-menu">
+            <label for="major-navigation">
+                <select name="major-navigation" id="major-navigation">
+                    <option value="about-us.html">About us</option>
+                    <option value="#">Faculty &amp; staff</option>
+                    <option value="undergrad-students.html">Undergraduate students</option>
+                    <option value="#">Graduate students</option>
+                    <option value="courses-syllabi.htlm">Courses &amp; syllabi</option>
+                    <option value="#">News &amp; announcements</option>
+                    <option value="#">Friends &amp; alumni</option>
+                    <option value="contact-us.html">Contact us</option>
+                </select>
+            </label>
+        </nav>
+
         <div class="brown-box">
-            <aside class="left">
-                <nav>
-                    <a href="#">About us</a>
+            <aside class="left-side">
+                <nav class="left-nav">
+                    <a href="about-us.html">About us</a>
                     <a href="#">Faculty &amp; staff</a>
-                    <a href="#">Undergraduate students</a>
+                    <a href="undergrad-students.html">Undergraduate students</a>
                     <a href="#">Graduate students</a>
-                    <a href="#">Courses &amp; Syllabi</a>
+                    <a href="courses-syllabi.html">Courses & syllabi</a>
                     <a href="#">News &amp; announcements</a>
                     <a href="#">Friends &amp; alumni</a>
-                    <a href="#">Contact us</a>
+                    <a href="contact-us.html">Contact us</a>
                 </nav>
 
-                <div class="links">
-                    <a href="#">
-                        <img src="files/login-humis.gif" alt="Log in to Humis">
-                    </a>
-
-                    <a href="#">
-                        <img src="files/login-cis.gif" alt="Log in to CIS">
-                    </a>
+                <div class="login-links">
+                    <img src="files/login-cis.gif" alt="log in CIS"/>
+                    <img src="files/login-humis.gif" alt="log in HUMIS"/>
                 </div>
+
             </aside>
 
-            <aside class="right">
-                <img src="files/women_w_pottery.jpg" alt="Pottery">
+            <main>
+                <img src="files/women_w_pottery.jpg" alt="women with pottery"/>
 
-                <h1>News &amp; Announcements</h1>
-
-                <p> <strong> Met wismodo lestrud mod ent lum dit </Strong>
-                    nim iure erostis nos nulpute ming ea conse molore dipis nullutem numsan velis nisi blaor
+                <h1>NEWS & ANNOUNCEMENTS</h1>
+                <p>The History of Women & Gender in Mexico: Met wismodo lestrud mod ent lum dit nim iure erostis nos nulpute ming ea conse molore dipis nullutem numsan velis nisi blaor
                     sequis nulputem quat ilit wismolortis ad dunt lutat eliquisl utat vulla conulla faccum vel
                     inibh erci tie conulla feummod dolor aut accumsan vel esequisi bla adio odolorting erosto
-                    cor iriustie commod minciliquate tatum vero odipit, vulla feuisis molore tat, sim dit alis
-                </p>
+                    cor iriustie commod minciliquate tatum vero odipit, vulla feuisis molore tat, sim dit alis</p>
+                <p>>> MORE NEWS & ANNOUNCEMENTS</p>
+            </main>
 
-                <p> Met wismodo lestrud mod ent lum dit
-                    nim iure erostis nos nulpute ming ea conse molore dipis nullutem numsan velis nisi blaor
-                    sequis nulputem quat ilit wismolortis ad dunt lutat eliquisl utat vulla conulla faccum vel
-                    inibh erci tie conulla feummod dolor aut accumsan vel esequisi bla adio odolorting erosto
-                    cor iriustie commod minciliquate tatum vero odipit, vulla feuisis molore tat, sim dit alis
-                </p>
-
-                <p class="link">
-                    <a href="#">
-                        >> More news &amp;announcements
-                    </a>
-                </p>
-            </aside>
-
-            <div style="clear: both"></div>
         </div>
 
         <nav class="bottom">
