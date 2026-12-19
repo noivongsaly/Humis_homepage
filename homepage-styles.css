@@ -3,10 +3,12 @@
 }
 body {
     background-color: #292827;
+    display: flex;
+    justify-content: center;
     font-family: Arial, Helvetica, sans-serif;
 
     div.container { /* Container div */
-        min-width: 290px;
+        min-width: 390px;
         max-width: 780px;
         margin: 0 auto;
         background-color: #fff;
@@ -26,7 +28,7 @@ body {
             background-position: bottom right;
 
             > nav {
-                text-align: right;
+                text-align: center;
                 font-size: 10px;
                 text-transform: uppercase;
 
@@ -36,7 +38,6 @@ body {
                     padding-right: 5px;
                     margin-right: 5px;
                     text-decoration: none;
-
                     &:hover {
                         text-decoration: underline;
                     }
@@ -66,22 +67,42 @@ body {
         }
 
         div.brown-box {
-            min-height: 400px;
+            min-height: 530px;
             background-color: #C8CAAF;
-            padding: 10px;
+            padding: 25px;
             margin: 10px 0 100px 0;
             border-radius: 10px;
+
+            div {
+                margin-top: 180px;
+                width: 100%;
+            }
+
 
             main {
                 background-color: white;
                 padding: 10px;
+                min-height: 250px;
+
+                h1 {
+                    color: var(--engDeptGreen);
+                    font-size: 16px;
+                    font-weight: lighter;
+                    border-bottom: #A12D37 2px dotted;
+                    padding-bottom: 10px;
+                    letter-spacing: 1.5px;
+                    margin-top: 10px;
+                }
+
 
                 img {
                     width: 100%;
                 }
             }
 
+
             aside {
+                min-height: 100%;
 
                 &.left {
                     float: left;
@@ -161,7 +182,6 @@ body {
 
         @media screen and (width >= 800px) {
             /* A breakpoint */
-            border: 10px solid yellow;
 
             section.middle {
                 > nav {
@@ -203,6 +223,7 @@ body {
                     main {
                         float: right;
                         width: 60%;
+                        min-height: 500px;
                     }
                 }
             }

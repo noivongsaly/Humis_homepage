@@ -3,6 +3,7 @@
     --black: #000000;
     --green-light: #BAB697;
     --grey-light: #F2F1F0;
+    --burgandy: #A12D37;
 }
 
 /* I'm doing mobile styling FIRST!! */
@@ -128,7 +129,7 @@ body {
                     padding-bottom: 20px;
 
                     nav.left-nav {
-                        margin: 20px 20px 0 0;
+                        margin: 20px 20px 10px 10px;
 
                         a {
                             display: block;
@@ -167,6 +168,10 @@ body {
 
                     nav.minor {
                         justify-content: flex-end;
+                    }
+
+                    main {
+                        min-height: 500px;
                     }
                 }
             }
